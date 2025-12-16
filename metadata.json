@@ -1,0 +1,7 @@
+{
+  "name": "Dashboard Asrama SK Tatau",
+  "description": "Sistem pengurusan asrama profesional untuk Sekolah Kebangsaan Tatau.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
